@@ -1,0 +1,7 @@
+{
+  "name": "PC Game Remote",
+  "description": "Turn your phone into a low-latency PC Game Remote, trackpad mouse, WASD keyboard controller & media remote over Wi-Fi UDP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
